@@ -110,12 +110,6 @@ I'm **Purv Patel**, a **Software Developer at Defenxee** (Ahmedabad, India ðŸ‡®ð
   <img height="165" src="https://github-readme-stats.vercel.app/api/top-langs/?username=PatelPurv2111&layout=compact&theme=tokyonight&hide_border=true&bg_color=0D1117" alt="Top Languages" />
 </div>
 
-<br/>
-
-<div align="center">
-  <img width="100%" src="https://github-readme-activity-graph.vercel.app/graph?username=PatelPurv2111&theme=tokyo-night&hide_border=true&bg_color=0D1117&area=true" alt="Contribution Activity Graph" />
-</div>
-
 <!-- Footer Wave -->
 <div align="center">
   <img width="100%" src="https://capsule-render.vercel.app/api?type=waving&color=0:58A6FF,50:1F6FEB,100:0D1117&height=100&section=footer" alt="Footer Wave" />
