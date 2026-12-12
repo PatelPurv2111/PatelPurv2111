@@ -1,6 +1,6 @@
 <!-- Animated Hero Banner -->
 <div align="center">
-  <img width="100%" src="https://capsule-render.vercel.app/api?type=waving&color=0:0D1117,50:1F6FEB,100:58A6FF&height=180&section=header&text=Purv%20Patel&fontSize=44&fontColor=FFFFFF&animation=fadeIn&fontAlignY=38&desc=AI%20Engineer%20%E2%80%A2%20OT%2FICS%20Cybersecurity%20Developer&descAlignY=62&descSize=18" alt="Purv Patel Banner" />
+  <img width="100%" src="https://capsule-render.vercel.app/api?type=waving&color=0:0D1117,50:1F6FEB,100:58A6FF&height=180&section=header&text=Purv%20Patel&fontSize=44&fontColor=FFFFFF&animation=fadeIn&fontAlignY=38&desc=Software%20Developer&descAlignY=62&descSize=18" alt="Purv Patel Banner" />
 </div>
 
 <!-- Typing Tagline -->
@@ -17,7 +17,7 @@
   <a href="https://www.linkedin.com/in/patel-purv">
     <img src="https://img.shields.io/badge/LinkedIn-0A66C2?style=for-the-badge&logo=linkedin&logoColor=white" alt="LinkedIn" />
   </a>
-  <a href="mailto:purvpatel9876@gmail.com">
+  <a href="mailto:patelpurv2111@gmail.com">
     <img src="https://img.shields.io/badge/Email-EA4335?style=for-the-badge&logo=gmail&logoColor=white" alt="Email" />
   </a>
   <a href="https://github.com/PatelPurv2111">
